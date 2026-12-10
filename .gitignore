@@ -1,0 +1,17 @@
+/.venv/
+/reanalysis/
+__pycache__/
+*.py[cod]
+
+# Restricted study working files
+analysis_private/
+all_footprint_metrics_private.csv.gz
+coordinator_key_private.csv
+
+# SQLite sidecars
+*.gpkg-wal
+*.gpkg-shm
+*.gpkg-journal
+
+# GIS files (too large for GitHub)
+*.gpkg

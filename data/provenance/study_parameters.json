@@ -1,0 +1,51 @@
+{
+  "baseline": {
+    "gaussian_sigma_m": [250, 500, 1000],
+    "gaussian_truncation_sigma": 3,
+    "minimum_weighted_support": 0.8,
+    "minimum_relief_m": 5,
+    "minimum_region_area_m2": 10000,
+    "labelling_connectivity": 8,
+    "polygonization_connectivity": 4,
+    "graph_directed_overlap_minimum": 0.5,
+    "selection_reciprocal_overlap_minimum": 0.5,
+    "selection_min_scale_specific_full_support_fraction": 0.95,
+    "selection_preferred_sigma_m": 500,
+    "polygon_overlap_tolerance_m2": 0.000001
+  },
+  "measurements": {
+    "exterior_ring_m": 250,
+    "ring_relief_interior_quantile": 0.9,
+    "ring_relief_exterior_quantile": 0.5,
+    "relative_height_anchors": [0.05, 0.95],
+    "relative_height_zone_breakpoints": [0.2, 0.8],
+    "minimum_footprint_coverage_fraction": 0.8,
+    "minimum_ring_coverage_fraction": 0.8,
+    "minimum_slope_cells_per_zone": 20,
+    "gentle_slope_limit_deg": 5
+  },
+  "sensitivity": {
+    "tiles": ["tile_3", "tile_8"],
+    "tested_relief_m": [3, 5, 8, 10],
+    "tested_minimum_area_m2": [5000, 10000, 20000, 50000],
+    "tested_weighted_support": [0.7, 0.8, 0.9],
+    "tested_overlap_fractions": [0.3, 0.5, 0.7],
+    "scale_subsets_m": [[250, 500, 1000], [500, 1000], [250, 500]],
+    "baseline_recovery_iou": 0.5
+  },
+  "simulated_elevation_noise": {
+    "tiles": ["tile_3", "tile_8"],
+    "analysis_square_width_m": 4000,
+    "processing_halo_m": 2000,
+    "delineation_sigma_m": 500,
+    "elevation_sd_m": [1, 2],
+    "noise_kernel_sigma_m": 16,
+    "realizations_per_amplitude_per_tile": 20,
+    "random_seed": 20261116
+  },
+  "grid_check": {
+    "comparison_spacing_m": 8,
+    "resampling": "bilinear",
+    "projection": "respective local UTM CRS"
+  }
+}

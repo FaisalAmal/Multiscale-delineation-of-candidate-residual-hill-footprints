@@ -1,0 +1,4 @@
+* text=auto
+data/derived/footprints.gpkg filter=lfs diff=lfs merge=lfs -text
+data/tables/*.csv -text
+data/provenance/*.json -text

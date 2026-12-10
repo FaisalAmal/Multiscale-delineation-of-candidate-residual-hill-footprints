@@ -1,0 +1,14 @@
+# Observed study environment: Python 3.11.10, SAGA GIS 9.13.0.
+numpy==1.26.4
+scipy==1.16.0
+rasterio==1.3.6
+fiona==1.9.1
+geopandas==1.1.1
+shapely==2.0.1
+pandas==2.3.3
+matplotlib==3.10.6
+scikit-image==0.26.0
+scikit-learn==1.7.2
+pyogrio==0.10.0
+pyproj==3.5.0
+joblib==1.5.2

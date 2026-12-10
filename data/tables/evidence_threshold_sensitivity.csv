@@ -1,0 +1,16 @@
+tile,rule,associated,groups,retained_baseline_representatives
+tile_1,evidence_associated,1095,371,235
+tile_1,assoc_one_cell,1089,369,233
+tile_1,assoc_one_pct,1088,368,232
+tile_2,evidence_associated,57,19,5
+tile_2,assoc_one_cell,57,19,5
+tile_2,assoc_one_pct,57,19,5
+tile_3,evidence_associated,1525,448,260
+tile_3,assoc_one_cell,1520,446,259
+tile_3,assoc_one_pct,1507,443,257
+tile_5-6,evidence_associated,426,151,71
+tile_5-6,assoc_one_cell,426,151,71
+tile_5-6,assoc_one_pct,426,151,71
+tile_8,evidence_associated,1267,357,201
+tile_8,assoc_one_cell,1267,357,201
+tile_8,assoc_one_pct,1267,357,201
