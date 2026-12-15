@@ -4,7 +4,6 @@ Run the commands below from the repository root. The study used Python 3.11.10, 
 
 ## Published data
 
-- [Footprint geometry and measurements](../data/derived/) join one-to-one on `object_id`. `scales_in_group` counts scales reached through direct and transitive graph links. `mean_link_iou` averages direct incident links and is blank for footprints with no link. `independent_representative` marks the evidence-independent selection, which carries forward the archived range exclusion flags.
 - `descriptors_by_*.csv` and `representatives_by_tile.csv` report medians, quartiles, and 10th and 90th percentiles. `n` counts footprints and `measured` counts those with complete terrain support. Ring relief can be measured for a footprint with inadequate slope-zone coverage.
 - `collar_and_area_coverage.csv` uses valid DEM terrain for mapped area fractions and distinct collars within valid terrain for collar fractions. The `union` rows deduplicate mapped cells and collar coordinates across scales. `collar_intersection_by_size.csv` stratifies counts by area, domain, and scale. `evidence_threshold_sensitivity.csv` reports associated footprints, groups with an associated member, and archived case representatives that retain direct association under each rule.
 - `cross_scale_stability.csv` describes the overlap graph. `representative_effect_sizes.csv` gives the unadjusted one-per-group comparisons. `sensitivity.csv`, `noise_summary.csv`, and `grid_*.csv` report the numerical behaviour checks.
@@ -56,7 +55,3 @@ The Tile 5–6 range-flag check reruns both representative selectors using the s
 ```powershell
 python scripts/analysis/range_review_sensitivity.py --measurements $measurements --scale-links "$run/inventory/tile_5-6/scale_links.csv"
 ```
-
-## Render the current manuscript
-
-The Markdown manuscript and figures are under [manuscript/](../manuscript/). For the PDF, run `tectonic main.tex` from the extracted arXiv source archive, which contains the TeX file and figures.

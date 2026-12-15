@@ -364,4 +364,4 @@ Figure S1 provides a local example of the 500 m delineation output over the Tile
 
 ![Example delineation output in the Tile 3 pilot](figures/figure_tile_3.png)
 
-**Figure S1.** Example delineation output in the Tile 3 pilot area overlaid on DEMNAS hillshade. Thin dark lines mark 500 m seed outlines and teal-filled polygons mark evidence-associated footprints. The scale bar indicates 2 km and the arrow marks north.
+**Figure S1.** Example delineation output in the Tile 3 pilot area overlaid on DEMNAS hillshade. Thin dark lines mark 500 m seed outlines and teal-filled polygons mark evidence-associated footprints.
